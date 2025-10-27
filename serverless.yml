@@ -1,0 +1,16 @@
+service: serverless
+
+plugins:
+  - serverless-offline
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+
+functions:
+  main:
+    handler: dist/src/lambda.handler
+    events:
+      - http:
+          method: ANY
+          path: '/shared/{proxy+}'
