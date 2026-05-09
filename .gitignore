@@ -36,6 +36,3 @@ lerna-debug.log*
 
 .env
 .npmrc
-
-# Claude Code local config
-CLAUDE.md
